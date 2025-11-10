@@ -1,0 +1,457 @@
+<!DOCTYPE html><html><head>
+      <title>assignment</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:///c:\Users\gajra\.vscode\extensions\shd101wyy.markdown-preview-enhanced-0.8.20\crossnote\dependencies\katex\katex.min.css">
+      
+      
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <!-- The content below will be included at the end of the <head> element. --><script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script></head><body for="html-export">
+    
+    
+      <div class="crossnote markdown-preview  ">
+      
+<h1 id="js-assignment-28-oct-2025">JS-Assignment 28-Oct-2025 </h1>
+<hr>
+<h2 id="introduction-to-javascript">Introduction to JavaScript </h2>
+<h3 id="1-open-any-website-rarr-right-click-rarr-inspect-rarr-console-rarr-type-documenttitle">1. Open any website → right-click → Inspect → Console → type: <code>document.title</code> </h3>
+<h4 id="ans"><em>Ans</em> </h4>
+<p><img src="./images/Screenshot-1.png" alt="screenshot-1"></p>
+<h3 id="2-try-alerthello-from-sheryians">2. Try: <code>alert("Hello From Sheryians")</code> </h3>
+<h4 id="ans-1"><em>Ans</em> </h4>
+<p><img src="./images/Screenshot-2.png" alt="screenshot-2"></p>
+<h3 id="3-write-one-line-in-your-own-words-if-html-is-skeleton-css-is-clothes--what-is-js">3. Write one line in your own words: "If <em>HTML</em> is <em>skeleton</em>, <em>CSS</em> is <em>clothes</em> — what is <em>JS</em>?" </h3>
+<h4 id="ans-2"><em>Ans</em> </h4>
+<p>If HTML is skeleton, CSS is cloths then JS is like nervous system or brain.<br>
+It tell the elements of webpage what to do when interacted with user or not.</p>
+<h3 id="4-write-one-example-of-where-youve-seen-js-being-used-like-popup-animation-etc">4. Write one example of where you've seen <em>JS</em> being used (<em>like popup, animation, etc.</em>) </h3>
+<h4 id="ans-3"><em>Ans</em> </h4>
+<p>I seen Js in Animation, Toaster, Cursor Trail, Texts and many more.</p>
+<p><strong><em>Like for example</em></strong></p>
+<p><img src="./images/animation.gif" alt="animation"></p>
+<p>The Sliding animation that we get after clicking a button.<br>
+It all happened because of <strong>JavaScript</strong></p>
+<hr>
+<h2 id="linking-javascript-files">Linking JavaScript Files </h2>
+<h3 id="1-create-an-html-file-and-link-js-file">1. Create an <em>HTML</em> file and link <em>JS</em> file </h3>
+<h4 id="ans-4"><em>Ans</em> </h4>
+<ol>
+<li>Created <code>index.html</code></li>
+</ol>
+<pre data-role="codeBlock" data-info="html" class="language-html html"><code><span class="token doctype"><span class="token punctuation">&lt;!</span><span class="token doctype-tag">DOCTYPE</span> <span class="token name">html</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>html</span> <span class="token attr-name">lang</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>en<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>head</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>meta</span> <span class="token attr-name">charset</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>UTF-8<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>meta</span> <span class="token attr-name">name</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>viewport<span class="token punctuation">"</span></span> <span class="token attr-name">content</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>width=device-width, initial-scale=1.0<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>title</span><span class="token punctuation">&gt;</span></span>Document<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>title</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>head</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>body</span><span class="token punctuation">&gt;</span></span>
+    
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>body</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>html</span><span class="token punctuation">&gt;</span></span>
+</code></pre><ol start="2">
+<li>Created <code>app.js</code> and then linked to <code>index.html</code> using <code>script tag</code></li>
+</ol>
+<pre data-role="codeBlock" data-info="html" class="language-html html"><code><span class="token doctype"><span class="token punctuation">&lt;!</span><span class="token doctype-tag">DOCTYPE</span> <span class="token name">html</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>html</span> <span class="token attr-name">lang</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>en<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>head</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>meta</span> <span class="token attr-name">charset</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>UTF-8<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>meta</span> <span class="token attr-name">name</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>viewport<span class="token punctuation">"</span></span> <span class="token attr-name">content</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>width=device-width, initial-scale=1.0<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>title</span><span class="token punctuation">&gt;</span></span>Document<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>title</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>head</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>body</span><span class="token punctuation">&gt;</span></span>
+    
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>script</span> <span class="token attr-name">src</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>app.js<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span><span class="token script"></span><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>script</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>body</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>html</span><span class="token punctuation">&gt;</span></span>
+</code></pre><h3 id="2-in-appjs-write-consolelogconnected">2. In <code>app.js</code>, write: <code>console.log("connected!")</code> </h3>
+<h4 id="ans-5"><em>Ans</em> </h4>
+<p>In <code>app.js</code> we typed -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token string">"connected"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><p>And as output we got -</p>
+<p><img src="./images/Screenshot-3.png" alt="screenshot-3"></p>
+<h3 id="3-move-the-script-tag-to-the-section-and-see-what-happens">3. Move the <code>script tag</code> to the section and see what happens </h3>
+<h4 id="ans-6"><em>Ans</em> </h4>
+<p>After moving <code>script tag</code> to the section -</p>
+<pre data-role="codeBlock" data-info="html" class="language-html html"><code><span class="token doctype"><span class="token punctuation">&lt;!</span><span class="token doctype-tag">DOCTYPE</span> <span class="token name">html</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>html</span> <span class="token attr-name">lang</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>en<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>head</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>meta</span> <span class="token attr-name">charset</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>UTF-8<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>meta</span> <span class="token attr-name">name</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>viewport<span class="token punctuation">"</span></span> <span class="token attr-name">content</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>width=device-width, initial-scale=1.0<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>title</span><span class="token punctuation">&gt;</span></span>Document<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>title</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>script</span> <span class="token attr-name">src</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>app.js<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span><span class="token script"></span><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>script</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>head</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>body</span><span class="token punctuation">&gt;</span></span>
+
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>body</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>html</span><span class="token punctuation">&gt;</span></span>
+</code></pre><p>Because of this now we can't access html elements effectively because html doesn't load at first and our script started early and trying to access those elements those are not loaded yet.</p>
+<h3 id="4-try-using-defer">4. Try Using <code>defer</code> </h3>
+<pre data-role="codeBlock" data-info="html" class="language-html html"><code><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>script</span> <span class="token attr-name">defer</span> <span class="token attr-name">src</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>script1.js<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span><span class="token script"></span><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>script</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>script</span> <span class="token attr-name">defer</span> <span class="token attr-name">src</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>script2.js<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span><span class="token script"></span><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>script</span><span class="token punctuation">&gt;</span></span>
+</code></pre><h4 id="ans-7"><em>ANS</em> </h4>
+<p>After using <code>defer</code> in <code>script tag</code> -</p>
+<pre data-role="codeBlock" data-info="html" class="language-html html"><code><span class="token doctype"><span class="token punctuation">&lt;!</span><span class="token doctype-tag">DOCTYPE</span> <span class="token name">html</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>html</span> <span class="token attr-name">lang</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>en<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>head</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>meta</span> <span class="token attr-name">charset</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>UTF-8<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>meta</span> <span class="token attr-name">name</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>viewport<span class="token punctuation">"</span></span> <span class="token attr-name">content</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>width=device-width, initial-scale=1.0<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>title</span><span class="token punctuation">&gt;</span></span>Document<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>title</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>script</span> <span class="token attr-name">defer</span> <span class="token attr-name">src</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>app.js<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span><span class="token script"></span><span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>script</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>head</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>body</span><span class="token punctuation">&gt;</span></span>
+
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>body</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>html</span><span class="token punctuation">&gt;</span></span>
+</code></pre><p>By using <code>defer</code> in <code>script tag</code> in <code>head</code> section we can make js load and html load simultaneously. And removes all the problem that we were getting above like accessing the element that doesn't loaded.</p>
+<hr>
+<h2 id="running-js-in-browser-console">Running JS in Browser Console </h2>
+<h3 id="1-open-console-and-type-2--2">1. Open Console and type: <code>2 + 2</code> </h3>
+<h4 id="ans-8"><em>Ans</em> </h4>
+<p>After Opening Console via DevTools and typing <code>2 + 2</code> we got -</p>
+<p><img src="./images/Screenshot-4.png" alt="screenshot-4"></p>
+<h3 id="2-type-alerthi">2. Type: <code>alert("Hi")</code> </h3>
+<h4 id="ans-9"><em>Ans</em> </h4>
+<p>After typing -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token function">alert</span><span class="token punctuation">(</span><span class="token string">"Hi"</span><span class="token punctuation">)</span>
+</code></pre><p>We got an alert-</p>
+<p><img src="./images/Screenshot-5.png" alt="screenshot-5"></p>
+<h3 id="3-try-promptyour-name">3. Try: <code>prompt("Your name?")</code> </h3>
+<h4 id="ans-10"><em>Ans</em> </h4>
+<p>After Typing -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token function">prompt</span><span class="token punctuation">(</span><span class="token string">"Your name?"</span><span class="token punctuation">)</span>
+</code></pre><p>We got an prompt box in which I typed my name <code>Harsh Gajrani</code>-</p>
+<p><img src="./images/Screenshot-6.png" alt="screenshot-6"></p>
+<h3 id="4-type-let-city--bhopal-city">4. Type: <code>let city = "Bhopal"; city</code> </h3>
+<h4 id="ans-11"><em>Ans</em> </h4>
+<p>After typing -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> city <span class="token operator">=</span> <span class="token string">"Bhopal"</span><span class="token punctuation">;</span>
+city<span class="token punctuation">;</span>
+</code></pre><p>We got <code>"Bhopal"</code> as output -</p>
+<p><img src="./images/Screenshot-7.png" alt="screenshot-7"></p>
+<hr>
+<h2 id="variables-and-keywords-var-let-const">Variables and Keywords (<code>var</code>, <code>let</code>, <code>const</code>) </h2>
+<h3 id="1-declare-your-name-using-all-three-var-a--harsh-let-b--sheryians-const-c--school">1. Declare your name using all three: <code>var a = "Harsh"; let b = "Sheryians"; const c = "School";</code> </h3>
+<h4 id="ans-12"><em>Ans</em> </h4>
+<p>We declared a, b, and c as follows -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-var">var</span> a <span class="token operator">=</span> <span class="token string">"Harsh"</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> b <span class="token operator">=</span> <span class="token string">"Himanshu"</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-const">const</span> c <span class="token operator">=</span> <span class="token string">"BSK"</span><span class="token punctuation">;</span>
+</code></pre><h3 id="2-try-reassigning-them-a--updated-b--updated-c--updated">2. Try reassigning them: <code>a = "Updated"; b = "Updated"; c = "Updated";</code> </h3>
+<h4 id="ans-13"><em>Ans</em> </h4>
+<p>After reassigning a, b, and c -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code>a <span class="token operator">=</span> <span class="token string">"Harshita"</span><span class="token punctuation">;</span>
+b <span class="token operator">=</span> <span class="token string">"Himanshi"</span><span class="token punctuation">;</span>
+c <span class="token operator">=</span> <span class="token string">"Central"</span><span class="token punctuation">;</span>
+</code></pre><p>from</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-var">var</span> a <span class="token operator">=</span> <span class="token string">"Harsh"</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> b <span class="token operator">=</span> <span class="token string">"Himanshu"</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-const">const</span> c <span class="token operator">=</span> <span class="token string">"BSK"</span><span class="token punctuation">;</span>
+</code></pre><p>We got an error for reassigning value in constant c</p>
+<p><img src="./images/Screenshot-8.png" alt="screenshot-8"></p>
+<h3 id="3-create-a-variable-inside-curly-braces--using-let-and-log-it-outside">3. Create a variable inside curly braces <code>{}</code> using <code>let</code> and log it outside. </h3>
+<h4 id="ans-14"><em>Ans</em> </h4>
+<p>Code for this -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token punctuation">{</span>
+    <span class="token keyword keyword-let">let</span> a <span class="token operator">=</span> <span class="token string">"HI"</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span>a<span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><h3 id="4-predict-output-before-running">4. Predict output before running. </h3>
+<h4 id="ans-15"><em>Ans</em> </h4>
+<p>We will get an error of <code>a</code> variable is not defined. We get ths because let is <code>block scoped</code> so its reach is only under curly braces if defined in braces. Outside braces we can't use variable created with <code>let</code> keyword in braces.</p>
+<p><img src="./images/Screenshot-9.png" alt="screenshot-8"></p>
+<h3 id="5-write-three-examples-where-const-is-useful-like-pi-baseurl-etc">5. Write three examples where <code>const</code> is useful (like PI, baseURL, etc.) </h3>
+<h4 id="ans-16"><em>Ans</em> </h4>
+<p>We can use <code>const</code> to hold values like -</p>
+<ol>
+<li>Elements like head, using <code>querySelector</code></li>
+<li>For holding fixed values for mathematical calculations like <em>discount</em>, <em>gravity</em>, etc.</li>
+<li><em>Timestamp</em> for animations.</li>
+</ol>
+<hr>
+<h2 id="logging-and-interaction-console-alert-and-prompt">Logging and Interaction (<code>console</code>, <code>alert</code>, and <code>prompt</code>) </h2>
+<h3 id="1-log-name-age-and-city-using-consolelog-consoleinfo-and-consolewarn">1. Log name, age, and city using <code>console.log</code>, <code>console.info</code>, and <code>console.warn</code>. </h3>
+<h4 id="ans-17"><em>Ans</em> </h4>
+<p>After typing the following code -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> name <span class="token operator">=</span> <span class="token string">"Harsh"</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> age <span class="token operator">=</span> <span class="token number">22</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> city <span class="token operator">=</span> <span class="token string">"Chittorgarh"</span><span class="token punctuation">;</span>
+
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span>name<span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">info</span><span class="token punctuation">(</span>age<span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">warn</span><span class="token punctuation">(</span>city<span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><p>We will get -</p>
+<p><img src="./images/Screenshot-10.png" alt="screenshot-10"></p>
+<h3 id="2-use-prompt-to-take-users-name-rarr-alert-a-welcome-message">2. Use <code>prompt</code> to take user's name → <code>alert</code> a welcome message. </h3>
+<h4 id="ans-18"><em>Ans</em> </h4>
+<p>After typing the following code -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> name <span class="token operator">=</span> <span class="token function">prompt</span><span class="token punctuation">(</span><span class="token string">"What's your name?"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token function">alert</span><span class="token punctuation">(</span><span class="token template-string"><span class="token template-punctuation string">`</span><span class="token string">Welcome </span><span class="token interpolation"><span class="token interpolation-punctuation punctuation">${</span>name<span class="token interpolation-punctuation punctuation">}</span></span><span class="token template-punctuation string">`</span></span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><p>We will get -</p>
+<p><img src="./images/output-1.gif" alt="output-1"></p>
+<h3 id="3-log-typeof-of-users-input">3. Log <code>typeof</code> of user's input. </h3>
+<h4 id="ans-19"><em>Ans</em> </h4>
+<p>After typing the following code -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> name <span class="token operator">=</span> <span class="token function">prompt</span><span class="token punctuation">(</span><span class="token string">"What's your name?"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token keyword keyword-typeof">typeof</span><span class="token punctuation">(</span>name<span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><p>We will get -</p>
+<p><img src="./images/Screenshot-11.png" alt="screenshot-11"></p>
+<p><code>string</code> as the type of our variable <code>name</code> via user input.</p>
+<h3 id="4-try-let-age---promptenter-age-consolelogage--5-observe-what-happens">4. Try: <code>let age  = prompt("Enter age:"); console.log(age + 5);</code> observe what happens. </h3>
+<h4 id="ans-20"><em>Ans</em> </h4>
+<p>After typing the following code -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> age <span class="token operator">=</span> <span class="token function">prompt</span><span class="token punctuation">(</span><span class="token string">"Enter age?"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span>age <span class="token operator">+</span> <span class="token number">5</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><p>After giving value <code>22</code> to <code>age</code> in <code>prompt</code> we got -</p>
+<p><img src="./images/Screenshot-12.png" alt="screenshot-12"></p>
+<p>So, Reason we got 225 is because by default prompt take input as string not number. And the operation we given <code>age + 5</code> in the end converted to <code>"22" + 5</code>. And as we know <code>+</code> also do concatenation as well as addition. In our case one operand converted to string that's <code>"22"</code> which caused concatenation. Hence we got output <code>225</code> as result of concatenation.</p>
+<p>To get result as "27" we have to use <code>parseInt()</code> as shown below -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> age <span class="token operator">=</span> <span class="token function">parseInt</span><span class="token punctuation">(</span><span class="token function">prompt</span><span class="token punctuation">(</span><span class="token string">"Enter age?"</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span>age <span class="token operator">+</span> <span class="token number">5</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><p>Then we will get output <code>27</code>, if we put <code>age</code> value <code>22</code> as number -</p>
+<p><img src="./images/Screenshot-13.png" alt="screenshot-13"></p>
+<p><code>parseInt()</code> converts our <code>age</code> variable into <code>number</code> or <code>int</code>. Hence we get <code>27</code> as result by having addition between <code>age + 5</code> which is <code>22 + 5</code>.</p>
+<h2 id="working-with-strings">Working with Strings </h2>
+<h3 id="1-type-let-msg--i-love-sheryians">1. Type <code>let msg = "I love Sheryians";</code> </h3>
+<h4 id="ans-21"><em>Ans</em> </h4>
+<p>Code we typed for this -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> msg <span class="token operator">=</span> <span class="token string">"I love Sheryians"</span><span class="token punctuation">;</span>
+</code></pre><h3 id="2-try-msgslice2-6-and-predict-the-result">2. Try <code>msg.slice(2, 6)</code> and predict the result. </h3>
+<h4 id="ans-22"><em>Ans</em> </h4>
+<p>After doing -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code>msg<span class="token punctuation">.</span><span class="token method function property-access">slice</span><span class="token punctuation">(</span><span class="token number">2</span><span class="token punctuation">,</span><span class="token number">6</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><p>The result we will get will be -</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token string">"love"</span>
+</code></pre><p>In this we sliced string from a index to other index by using <code>slice()</code>. In this we selected a index from where we have to slice and then selected number of steps or indexes we have to go. Hence we gets our sliced string.</p>
+<h3 id="3-try-msgsplit--and-count-words">3. Try <code>msg.split(" ")</code> and count words. </h3>
+<h4 id="ans-23"><em>Ans</em> </h4>
+<p>After doing -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code>msg<span class="token punctuation">.</span><span class="token method function property-access">split</span><span class="token punctuation">(</span><span class="token string">" "</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><p>The result we will get will be -</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token punctuation">[</span> <span class="token string">'I'</span>, <span class="token string">'love'</span>, <span class="token string">'Sheryians'</span> <span class="token punctuation">]</span>
+</code></pre><p>An <code>Array</code> of three members having there words <code>'I'</code>, <code>'love'</code>, <code>'Sheryians'</code>.</p>
+<p>In this we used <code>split()</code> to split the string with desired character we want to slice. For example we can split string with available characters, numbers, symbols and space present in the respected string only. The characters, numbers, symbols, etc that are not present in the string can't be used to split that string. If you still do nothing will happen because that characters is not in respected string.</p>
+<h3 id="4-try-msgreplacelove-study-at">4. Try <code>msg.replace("love", "study at")</code> </h3>
+<h4 id="ans-24"><em>Ans</em> </h4>
+<p>After doing -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code>msg<span class="token punctuation">.</span><span class="token method function property-access">replace</span><span class="token punctuation">(</span><span class="token string">"love"</span><span class="token punctuation">,</span> <span class="token string">"study at"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><p>The result we will get will be -</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>I study at Sheryians
+</code></pre><p><code>replace()</code> is used to replace a word or character from the string. If string have two or more same words in it only the first word will get replaced; others will be left out. To replace all we have to use <code>replaceAll()</code> it will replace all the matching words present in string.</p>
+<h3 id="5-template-string-example-let-name--harsh-consolelog-hey-name-welcome-to-js-">5. Template string example: <code>let name = "Harsh"; console.log(`Hey ${name}, welcome to JS!`);</code> </h3>
+<h4 id="ans-25"><em>Ans</em> </h4>
+<p>Code for this -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> name <span class="token operator">=</span> <span class="token string">"Harsh"</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token template-string"><span class="token template-punctuation string">`</span><span class="token string">Hey </span><span class="token interpolation"><span class="token interpolation-punctuation punctuation">${</span>name<span class="token interpolation-punctuation punctuation">}</span></span><span class="token string">, welcome to JS!</span><span class="token template-punctuation string">`</span></span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><p>The result we will get will be -</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>Hey Harsh, welcome to JS<span class="token operator">!</span>
+</code></pre><p>Template string is used to make string more reliable and easy to work with. Removing the most common problem of unnecessary concatenation while doing mathematical operation.</p>
+<h3 id="6-check-if-msgincludeslove">6. Check if <code>msg.includes("love")</code> </h3>
+<h4 id="ans-26"><em>Ans</em> </h4>
+<p>Code for this -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code>msg<span class="token punctuation">.</span><span class="token method function property-access">includes</span><span class="token punctuation">(</span><span class="token string">"love"</span><span class="token punctuation">)</span>
+</code></pre><p>The result we will get will be -</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token boolean">true</span>
+</code></pre><p>In this we used <code>includes()</code> tells us if string have this value or not. It gives us answer in <code>true</code> if value is found or <code>false</code> if value is not found.</p>
+<h2 id="statements-and-semicolons">Statements and Semicolons </h2>
+<h3 id="1-remove-semicolon-and-check-if-code-still-runs">1. Remove semicolon and check if code still runs. </h3>
+<h4 id="ans-27"><em>Ans</em> </h4>
+<p>Code for this -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> a <span class="token operator">=</span> <span class="token number">1</span>
+<span class="token keyword keyword-let">let</span> b <span class="token operator">=</span> <span class="token number">2</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span>a<span class="token punctuation">,</span> b<span class="token punctuation">)</span>
+</code></pre><p>The Result we will get will be -</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token number">1</span> <span class="token number">2</span>
+</code></pre><p>Removing <code>;</code> doesn't affected our code that much. Because JS gives us freedom to use <code>;</code> on our will. But for good practice always use <code>;</code>. Reason we didn't get error is because we typed next statement in next line. And that's why our code worked without error.</p>
+<h3 id="2-combine-two-statements-in-one-line-and-see-if-it-breaks">2. Combine two statements in one line and see if it breaks. </h3>
+<h4 id="ans-28"><em>Ans</em> </h4>
+<p>Code for this -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> a <span class="token operator">=</span> <span class="token number">1</span> <span class="token keyword keyword-let">let</span> b <span class="token operator">=</span> <span class="token number">2</span>
+</code></pre><p>This will give us the error -</p>
+<p><img src="./images/Screenshot-14.png" alt="screenshot-14"></p>
+<p>To correct it we can either do</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> a <span class="token operator">=</span> <span class="token number">1</span>
+<span class="token keyword keyword-let">let</span> b <span class="token operator">=</span> <span class="token number">2</span>
+</code></pre><p>or</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> a <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span> <span class="token keyword keyword-let">let</span> b <span class="token operator">=</span> <span class="token number">2</span><span class="token punctuation">;</span>
+</code></pre><p>or</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> a <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">,</span> b <span class="token operator">=</span> <span class="token number">2</span>
+</code></pre><p>These are some ways you can resolve error. Still always use <code>;</code> to terminate the line.</p>
+<h3 id="3-write-three-consolelog-statements-without-semicolons-and-predict-output">3. Write three console.log statements without semicolons and predict output. </h3>
+<h4 id="ans-29"><em>Ans</em> </h4>
+<p>Code for this -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token string">"A"</span><span class="token punctuation">)</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token string">"B"</span><span class="token punctuation">)</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token string">"C"</span><span class="token punctuation">)</span>
+</code></pre><p>Output will be -</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>A
+B
+C
+</code></pre><h2 id="comments">Comments </h2>
+<h3 id="1-write-your-name-as-a-single-line-comment">1. Write your name as a <code>single-line comment</code>. </h3>
+<h4 id="ans-30"><em>Ans</em> </h4>
+<p>Code for this -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token comment">// Harsh Gajrani</span>
+</code></pre><h3 id="2-write-a-three-line-comment-explaining-what-your-code-does">2. Write a three line <code>comment</code> explaining what your code does. </h3>
+<h4 id="ans-31"><em>Ans</em> </h4>
+<p>Code for this -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> name <span class="token operator">=</span> <span class="token string">"Harsh Gajrani"</span><span class="token punctuation">;</span>
+<span class="token comment">// Here we have a variable made by let keyword</span>
+<span class="token comment">// Our variable is 'name'</span>
+<span class="token comment">// And variable is containing value "Harsh Gajrani" which is a string</span>
+</code></pre><h3 id="3-hide-one-consolelog-using-comment-and-check-output">3. Hide one <code>console.log</code> using comment and check output. </h3>
+<h4 id="ans-32"><em>Ans</em> </h4>
+<p>Code for this -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token comment">// console.log("HIHI");</span>
+</code></pre><p>The Result for this -</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code></code></pre><p>Output is black because comments are skipped by the compiler/interpreter in the process.</p>
+<h2 id="expressions-vs-statements">Expressions vs Statements </h2>
+<h3 id="1-type-5--10-expression">1. Type <code>5 + 10</code> (expression). </h3>
+<h4 id="ans-33"><em>Ans</em> </h4>
+<p>Code for this -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token number">5</span> <span class="token operator">+</span> <span class="token number">10</span><span class="token punctuation">;</span>
+</code></pre><h3 id="2-type-let-x--10-statement">2. Type <code>let x = 10;</code> (statement). </h3>
+<h4 id="ans-34"><em>Ans</em> </h4>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> x <span class="token operator">=</span> <span class="token number">10</span><span class="token punctuation">;</span>
+</code></pre><h3 id="3-which-one-gives-a-value-immediately">3. Which one gives a value immediately? </h3>
+<h4 id="ans-35"><em>Ans</em> </h4>
+<p><code>5 + 10;</code> will give value immediately because its straight up an operation. There's no variable to store it so it just calculate and give answer there only.</p>
+<h3 id="4-try-let-y--5--10--2-consolelogy">4. Try: <code>let y = (5 + 10) * 2; console.log(y);</code> </h3>
+<h4 id="ans-36"><em>Ans</em> </h4>
+<p>Code for this -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> y <span class="token operator">=</span> <span class="token punctuation">(</span><span class="token number">5</span> <span class="token operator">+</span> <span class="token number">10</span><span class="token punctuation">)</span> <span class="token operator">*</span> <span class="token number">2</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span>y<span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><p>Result will be -</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token number">30</span>
+</code></pre><h3 id="5-write-one-line-explaining-the-difference-between-both">5. Write one line explaining the difference between both. </h3>
+<h4 id="ans-37"><em>Ans</em> </h4>
+<p>A <code>expression</code> produces up a value instantly like for example <code>5 + 10</code>. But a <code>statement</code> doesn't necessarily produces up value directly like for example <code>let x = 10</code>. To see value of x we have to console.log() it.</p>
+<h2 id="data-types">Data Types </h2>
+<h3 id="1-let-age--25-let-name--harsh-let-isstudent--true-let-skills--js-html-let-user--city-bhopal-let-x--null-let-y-let-z--symbolid">1. <code>let age = 25; let name = "Harsh"; let isStudent = true; let skills = ["JS", "HTML"]; let user = {city: "Bhopal"}; let x = null; let y; let z = Symbol("id");</code> </h3>
+<h4 id="ans-38"><em>Ans</em> </h4>
+<p>Code for this -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> age <span class="token operator">=</span> <span class="token number">25</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> name <span class="token operator">=</span> <span class="token string">"Harsh"</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> isStudent <span class="token operator">=</span> <span class="token boolean">true</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> skills <span class="token operator">=</span> <span class="token punctuation">[</span><span class="token string">"JS"</span><span class="token punctuation">,</span> <span class="token string">"HTML"</span><span class="token punctuation">]</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> user <span class="token operator">=</span> <span class="token punctuation">{</span> <span class="token literal-property property">city</span><span class="token operator">:</span> <span class="token string">"Bhopal"</span> <span class="token punctuation">}</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> x <span class="token operator">=</span> <span class="token keyword null nil keyword-null">null</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> y<span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> z <span class="token operator">=</span> <span class="token known-class-name class-name">Symbol</span><span class="token punctuation">(</span><span class="token string">"id"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><h3 id="2-log-typeof-each-variable">2. Log <code>typeof</code> each variable. </h3>
+<h4 id="ans-39"><em>Ans</em> </h4>
+<p>Code for this -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> age <span class="token operator">=</span> <span class="token number">25</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> name <span class="token operator">=</span> <span class="token string">"Harsh"</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> isStudent <span class="token operator">=</span> <span class="token boolean">true</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> skills <span class="token operator">=</span> <span class="token punctuation">[</span><span class="token string">"JS"</span><span class="token punctuation">,</span> <span class="token string">"HTML"</span><span class="token punctuation">]</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> user <span class="token operator">=</span> <span class="token punctuation">{</span> <span class="token literal-property property">city</span><span class="token operator">:</span> <span class="token string">"Bhopal"</span> <span class="token punctuation">}</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> x <span class="token operator">=</span> <span class="token keyword null nil keyword-null">null</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> y<span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> z <span class="token operator">=</span> <span class="token known-class-name class-name">Symbol</span><span class="token punctuation">(</span><span class="token string">"id"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token template-string"><span class="token template-punctuation string">`</span><span class="token string">typeof age -&gt; </span><span class="token interpolation"><span class="token interpolation-punctuation punctuation">${</span><span class="token keyword keyword-typeof">typeof</span><span class="token punctuation">(</span>age<span class="token punctuation">)</span><span class="token interpolation-punctuation punctuation">}</span></span><span class="token template-punctuation string">`</span></span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token template-string"><span class="token template-punctuation string">`</span><span class="token string">typeof name -&gt; </span><span class="token interpolation"><span class="token interpolation-punctuation punctuation">${</span><span class="token keyword keyword-typeof">typeof</span><span class="token punctuation">(</span>name<span class="token punctuation">)</span><span class="token interpolation-punctuation punctuation">}</span></span><span class="token template-punctuation string">`</span></span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token template-string"><span class="token template-punctuation string">`</span><span class="token string">typeof isStudent -&gt; </span><span class="token interpolation"><span class="token interpolation-punctuation punctuation">${</span><span class="token keyword keyword-typeof">typeof</span><span class="token punctuation">(</span>isStudent<span class="token punctuation">)</span><span class="token interpolation-punctuation punctuation">}</span></span><span class="token template-punctuation string">`</span></span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token template-string"><span class="token template-punctuation string">`</span><span class="token string">typeof skills -&gt; </span><span class="token interpolation"><span class="token interpolation-punctuation punctuation">${</span><span class="token keyword keyword-typeof">typeof</span><span class="token punctuation">(</span>skills<span class="token punctuation">)</span><span class="token interpolation-punctuation punctuation">}</span></span><span class="token template-punctuation string">`</span></span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token template-string"><span class="token template-punctuation string">`</span><span class="token string">typeof user -&gt; </span><span class="token interpolation"><span class="token interpolation-punctuation punctuation">${</span><span class="token keyword keyword-typeof">typeof</span><span class="token punctuation">(</span>user<span class="token punctuation">)</span><span class="token interpolation-punctuation punctuation">}</span></span><span class="token template-punctuation string">`</span></span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token template-string"><span class="token template-punctuation string">`</span><span class="token string">typeof x -&gt; </span><span class="token interpolation"><span class="token interpolation-punctuation punctuation">${</span><span class="token keyword keyword-typeof">typeof</span><span class="token punctuation">(</span>x<span class="token punctuation">)</span><span class="token interpolation-punctuation punctuation">}</span></span><span class="token template-punctuation string">`</span></span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token template-string"><span class="token template-punctuation string">`</span><span class="token string">typeof y -&gt; </span><span class="token interpolation"><span class="token interpolation-punctuation punctuation">${</span><span class="token keyword keyword-typeof">typeof</span><span class="token punctuation">(</span>y<span class="token punctuation">)</span><span class="token interpolation-punctuation punctuation">}</span></span><span class="token template-punctuation string">`</span></span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token template-string"><span class="token template-punctuation string">`</span><span class="token string">typeof z -&gt; </span><span class="token interpolation"><span class="token interpolation-punctuation punctuation">${</span><span class="token keyword keyword-typeof">typeof</span><span class="token punctuation">(</span>z<span class="token punctuation">)</span><span class="token interpolation-punctuation punctuation">}</span></span><span class="token template-punctuation string">`</span></span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><p>Result after using <code>typeof()</code> for each variable -</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>typeof age -<span class="token operator">&gt;</span> number
+typeof name -<span class="token operator">&gt;</span> string
+typeof isStudent -<span class="token operator">&gt;</span> boolean
+typeof skills -<span class="token operator">&gt;</span> object
+typeof user -<span class="token operator">&gt;</span> object
+typeof x -<span class="token operator">&gt;</span> object
+typeof y -<span class="token operator">&gt;</span> undefined
+typeof z -<span class="token operator">&gt;</span> symbol
+</code></pre><h3 id="3-change-one-value-and-recheck-typeof">3. Change one value and recheck <code>typeof</code> </h3>
+<h4 id="ans-40"><em>Ans</em> </h4>
+<p>Code for this -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> x <span class="token operator">=</span> <span class="token string">"hi"</span> <span class="token operator">*</span> <span class="token number">2</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token template-string"><span class="token template-punctuation string">`</span><span class="token string">typeof x -&gt; </span><span class="token interpolation"><span class="token interpolation-punctuation punctuation">${</span><span class="token keyword keyword-typeof">typeof</span><span class="token punctuation">(</span>x<span class="token punctuation">)</span><span class="token interpolation-punctuation punctuation">}</span></span><span class="token template-punctuation string">`</span></span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><p>Result we will get -</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>typeof x -<span class="token operator">&gt;</span> number
+</code></pre><h3 id="4-try-adding-a-number-and-string-together">4. Try adding a number and string together. </h3>
+<h4 id="ans-41"><em>Ans</em> </h4>
+<p>Code for this -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> x <span class="token operator">=</span> <span class="token string">"hi"</span> <span class="token operator">+</span> <span class="token number">2</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token template-string"><span class="token template-punctuation string">`</span><span class="token string">x -&gt; </span><span class="token interpolation"><span class="token interpolation-punctuation punctuation">${</span>x<span class="token interpolation-punctuation punctuation">}</span></span><span class="token template-punctuation string">`</span></span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><p>Result we will get -</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>x -<span class="token operator">&gt;</span> hi2
+</code></pre><p>If we add string and a number in the end result will come on the basis of concatenation not the addition.</p>
+<h2 id="special-values">Special Values </h2>
+<h3 id="1-log-1--0-0--0-numberabc-and-undefined--1">1. Log <code>1 / 0</code>, <code>0 / 0</code>, <code>Number("abc")</code>, and <code>undefined + 1</code> </h3>
+<h4 id="ans-42"><em>Ans</em> </h4>
+<p>Code for it -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token number">1</span> <span class="token operator">/</span> <span class="token number">0</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token number">0</span> <span class="token operator">/</span> <span class="token number">0</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token known-class-name class-name">Number</span><span class="token punctuation">(</span><span class="token string">"abc"</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span><span class="token keyword nil keyword-undefined">undefined</span> <span class="token operator">+</span> <span class="token number">1</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><h3 id="2-write-what-appears-infinity-nan-etc">2. Write what appears (<code>Infinity</code>, <code>NaN</code>, etc.) </h3>
+<h4 id="ans-43"><em>Ans</em> </h4>
+<p>Result will be -</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>Infinity
+NaN
+NaN
+NaN
+</code></pre><h3 id="3-write-one-line-explaining-when-to-use-null-vs-undefined">3. Write one line explaining when to use null vs undefined. </h3>
+<h4 id="ans-44"><em>Ans</em> </h4>
+<p>We use <code>null</code> when we know this variable will get value in future so we just give it a value like <code>null</code>. On other hand <code>undefined</code> is given automatically by js itself if we don't give any value to variable. We can give <code>undefined</code> by ourselves too.</p>
+<h2 id="primitive-vs-reference">Primitive vs Reference </h2>
+<h3 id="1-let-x--5-let-y--x-y--10-consolelogx-y">1. <code>let x = 5; let y = x; y = 10; console.log(x, y);</code> </h3>
+<h4 id="ans-45"><em>Ans</em> </h4>
+<p>Code for this -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> x <span class="token operator">=</span> <span class="token number">5</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> y <span class="token operator">=</span> x<span class="token punctuation">;</span>
+y <span class="token operator">=</span> <span class="token number">10</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span>x<span class="token punctuation">,</span> y<span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><p>Result will be -</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token number">5</span> <span class="token number">10</span>
+</code></pre><h3 id="2-let-obj1--name-harsh-let-obj2--obj1-obj2name--sheryians-consolelogobj1name">2. <code>let obj1 = {name: "Harsh"}; let obj2 = obj1; obj2.name = "Sheryians"; console.log(obj1.name);</code> </h3>
+<h4 id="ans-46"><em>Ans</em> </h4>
+<p>Code will be -</p>
+<pre data-role="codeBlock" data-info="js" class="language-javascript js"><code><span class="token keyword keyword-let">let</span> obj1 <span class="token operator">=</span> <span class="token punctuation">{</span>
+  <span class="token literal-property property">name</span><span class="token operator">:</span> <span class="token string">"Harsh"</span><span class="token punctuation">,</span>
+<span class="token punctuation">}</span><span class="token punctuation">;</span>
+<span class="token keyword keyword-let">let</span> obj2 <span class="token operator">=</span> obj1<span class="token punctuation">;</span>
+obj2<span class="token punctuation">.</span><span class="token property-access">name</span> <span class="token operator">=</span> <span class="token string">"Sheryians"</span><span class="token punctuation">;</span>
+<span class="token console class-name">console</span><span class="token punctuation">.</span><span class="token method function property-access">log</span><span class="token punctuation">(</span>obj1<span class="token punctuation">.</span><span class="token property-access">name</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre><p>Result will be -</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>Sheryians
+</code></pre><h3 id="3-observe-which-one-changes-together">3. Observe which one changes together. </h3>
+<h4 id="ans-47"><em>Ans</em> </h4>
+<p><code>let obj1 = { name: "Harsh", }; let obj2 = obj1;</code> will change together.</p>
+<h3 id="4-draw-memory-boxes-on-paper-to-visualize-difference">4. Draw memory boxes on paper to visualize difference. </h3>
+<h4 id="ans-48"><em>Ans</em> </h4>
+<p>For <code>let x = 5; let y = x; y = 10;</code></p>
+<p><img src="images\Screenshot-15.png" alt="screenshot-15"></p>
+<p>For <code>let obj1 = {name: "Harsh"}; let obj2 = obj1;</code></p>
+<p><img src="images\Screenshot-16.png" alt="screenshot-16"></p>
+
+      </div>
+      
+      
+    
+    
+    
+    
+    
+    
+  
+    </body></html>
